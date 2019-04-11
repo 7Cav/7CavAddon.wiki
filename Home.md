@@ -2,5 +2,5 @@
 
 
 **Development**
-- [Setup development environment](https://ace3mod.com/wiki/development/setting-up-the-development-environment.html) (ACE3) 
+- [Setup development environment](https://ace3mod.com/wiki/development/setting-up-the-development-environment.html) (ACE3 Documentation) 
 - [[Release]]
