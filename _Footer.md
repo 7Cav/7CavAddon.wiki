@@ -1,1 +1,1 @@
-[7th Cavalry Gaming](https://7cav.us/) 2018. | Maintained by S3 1BN Scripting Department
+[7th Cavalry Gaming](https://7cav.us/) 2019. | Maintained by S3 1BN Scripting Department
