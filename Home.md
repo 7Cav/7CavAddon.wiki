@@ -9,5 +9,4 @@ Most of the stuff in this package is dependent on other content creators' creati
 The mod and its systems are maintained and updated by the [7th Cavalry Gaming](https://7cav.us/) S3 - 1BN Scripting Department.
 
 **Development**
-- [Setup development environment](https://ace3mod.com/wiki/development/setting-up-the-development-environment.html) (ACE3 Documentation) 
-- [[Release]]
+- [Setup development environment](https://ace3.acemod.org/wiki/development/setting-up-the-development-environment) (ACE3 Documentation)
