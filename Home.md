@@ -1,5 +1,5 @@
-<img align="center" src="https://github.com/7Cav/7CavAddon/blob/master/resourses/logo.png">
-<p align="center"><p>
+
+<p align="center"><img align="center" src="https://github.com/7Cav/7CavAddon/blob/main/resources/logo.png?raw=true"  width="600"><p>
 <p align="center"><b>Welcome to the 7th Cavalry Community Addon wiki!</b><p>
 
 This is the **7CavAddon**. It is our own mod tailored for our needs and contains custom units, vehicles, and textures suitable for 7th Cavalry Gaming mission making and gameplay. In addition, the mod fixes and adjusts values of weapons and objects to function better with already existing content.
