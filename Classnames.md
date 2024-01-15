@@ -1,12 +1,4 @@
-BLU_USA_7CAV_F
-BLU_USA_7CAV_F
-BLU_USA_7CAV_F
-BLU_USA_7CAV_F
-BLU_USA_7CAV_F
-BLU_USA_7CAV_F
-BLU_USA_7CAV_F
-BLU_USA_7CAV_F
-BLU_USA_7CAV_F
+```
 BLU_USA_7CAV_F
 Cav_10x10_Pad1w
 Cav_10x10_Pad2w
@@ -202,7 +194,6 @@ Cav_1x2_Warhorse6b
 Cav_1x2_Warhorse6w
 Cav_1x2_Warhorse7b
 Cav_1x2_Warhorse7w
-Cav_Alpha_Infantry_Squads
 Cav_Alpha_Infantry_Squads
 Cav_Arlington_Britton
 Cav_Arlington_Carter
@@ -477,12 +468,6 @@ Cav_B_B_TeamLeader_Mustang_F
 Cav_B_B_TeamLeader_Mustang_F;
 Cav_B_base_F 
 Cav_B_base_F;
-Cav_B_base_F;
-Cav_B_base_F;
-Cav_B_base_F;
-Cav_B_base_F;
-Cav_B_base_F;
-Cav_B_base_F;
 Cav_B_Bravo_Atlas_base_F 
 Cav_B_Bravo_base_F 
 Cav_B_Bravo_Crew_base_F 
@@ -607,13 +592,9 @@ Cav_B_Training_Drill_Instructor_F
 Cav_B_Training_DrillInstructor_F 
 Cav_Bravo_Atlas_Squads
 Cav_Bravo_Infantry_Squads
-Cav_Bravo_Infantry_Squads
-Cav_Bravo_Logistical_Squads
 Cav_Bravo_Logistical_Squads
 Cav_Bravo_Stryker
 Cav_Bravo_Viking_Squads
-Cav_Charlie_Infantry_Squads
-Cav_Charlie_Infantry_Squads
 Cav_Charlie_Infantry_Squads
 cav_dragoon_A
 cav_dragoon_A_V1
@@ -724,3 +705,4 @@ Cav_Unit_Small_Charlie_4
 Cav_Unit_Small_Charlie_5
 Cav_Unit_Small_Charlie_6
 Cav_Wps_Heavy_F
+```
