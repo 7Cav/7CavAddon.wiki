@@ -1,4 +1,5 @@
 ## Features
+* [[Unit|Classnames]]
 * [[Insignias]]
 * [[Dynamic Objective|dynobj]] (Airframe training system)
 * [[Flags]]
@@ -14,7 +15,5 @@
 * Functions
   * [[Teleporter Button|Teleport]]
   * [[Automated Gate|Gate]]
-
-## Classnames
 
 ## Framework
