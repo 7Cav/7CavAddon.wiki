@@ -1,7 +1,13 @@
 ## Features
+* [[Insignias]]
+* [[Dynamic Objective|dynobj]] (Airframe training system)
+* [[Flags]]
+* [[Markers]]
+* [[UI Changes]]
+  * [[Quick Server join|UI-Changes#Quick-Server-join]]
 
 ## Mission Makers
-* Function
+* Functions
   * [[Teleporter Button|Teleport]]
   * [[Automated Gate|Gate]]
 
