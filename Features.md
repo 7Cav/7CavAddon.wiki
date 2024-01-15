@@ -6,6 +6,8 @@
 * [[UI Changes]]
   * [[Quick Server join|UI-Changes#Quick-Server-join]]
 * [[Prone Launcher]]
+* [[Supplie Crates|Supplies]]
+
 ## Mission Makers
 * Functions
   * [[Teleporter Button|Teleport]]
