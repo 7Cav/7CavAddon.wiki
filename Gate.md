@@ -15,5 +15,5 @@ The gate function creates a automated open and close gate system without require
 The function is applied manually via Eden on the objects init.
 
 ## See also
-- [[Features]]
+- [[Mission Makers|Features#Mission-Makers]]
 - [fnc_gate.sqf](https://github.com/7Cav/7CavAddon/blob/main/addons/mission/functions/fnc_gate.sqf) (Function)
