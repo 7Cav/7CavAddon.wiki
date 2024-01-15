@@ -10,7 +10,7 @@
 * [[Textures]]
 
 ## Mission Makers
-[[Textures]]
+* [[Textures]]
 * Functions
   * [[Teleporter Button|Teleport]]
   * [[Automated Gate|Gate]]
