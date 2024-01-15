@@ -15,5 +15,5 @@ This function allow you to set a teleporter from and to any kind of object takin
 The function is applied manually via Eden on the objects init.
 
 ## See also
-* [[Features]]
-* [fnc_gate.sqf](https://github.com/7Cav/7CavAddon/blob/main/addons/mission/functions/fnc_gate.sqf) (Function)
+- [[Mission Makers|Features#Mission-Makers]]
+- [fnc_teleport.sqf](https://github.com/7Cav/7CavAddon/blob/main/addons/mission/functions/fnc_teleport.sqf) (Function)
