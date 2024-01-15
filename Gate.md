@@ -14,5 +14,5 @@ The gate function creates a automated open and close gate system without require
 
 The function is applied manually via Eden on the objects init.
 
-## See also,
+## See also
 - [[Features]]
