@@ -1,5 +1,5 @@
 ## Features
-* [[Unit|Classnames]]
+* [[Classnames]]
 * [[Insignias]]
 * [[Dynamic Objective|dynobj]] (Airframe training system)
 * [[Flags]]
