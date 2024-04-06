@@ -1,6 +1,7 @@
-
+## Textures
 [Brownse paa texture files](https://github.com/7Cav/7CavAddon/tree/main/addons/textures/data)
-```
+```cpp
+// Textures
 \z\cav\addons\textures\data\arlington\Arlington_Britton.paa
 \z\cav\addons\textures\data\arlington\Arlington_Carter.paa
 \z\cav\addons\textures\data\arlington\Arlington_Krazee.paa
@@ -243,4 +244,53 @@
 \z\cav\addons\textures\data\vehicles\label\Units\Warhorse6_w.paa
 \z\cav\addons\textures\data\vehicles\label\Units\Warhorse7_b.paa
 \z\cav\addons\textures\data\vehicles\label\Units\Warhorse7_w.paa
+```
+
+## Insignias
+[Brownse paa texture files](https://github.com/7Cav/7CavAddon/tree/main/addons/insignia/data)
+```cpp
+// insignias
+\z\cav\addons\insignia\data\Alpha_1_A.paa
+\z\cav\addons\insignia\data\Alpha_1_B.paa
+\z\cav\addons\insignia\data\Alpha_1_C.paa
+\z\cav\addons\insignia\data\Alpha_1_D.paa
+\z\cav\addons\insignia\data\Alpha_1.paa
+\z\cav\addons\insignia\data\Alpha_2_A.paa
+\z\cav\addons\insignia\data\Alpha_2_B.paa
+\z\cav\addons\insignia\data\Alpha_2_C.paa
+\z\cav\addons\insignia\data\Alpha_2.paa
+\z\cav\addons\insignia\data\Bravo_1_1.paa
+\z\cav\addons\insignia\data\Bravo_1_3.paa
+\z\cav\addons\insignia\data\Bravo_1_4.paa
+\z\cav\addons\insignia\data\Bravo_1.paa
+\z\cav\addons\insignia\data\Bravo_2_1.paa
+\z\cav\addons\insignia\data\Bravo_2_2.paa
+\z\cav\addons\insignia\data\Bravo_2_3.paa
+\z\cav\addons\insignia\data\Bravo_2_4.paa
+\z\cav\addons\insignia\data\Bravo_2.paa
+\z\cav\addons\insignia\data\Bravo_3.paa
+\z\cav\addons\insignia\data\Charlie_1_1.paa
+\z\cav\addons\insignia\data\Charlie_1_2.paa
+\z\cav\addons\insignia\data\Charlie_1_3.paa
+\z\cav\addons\insignia\data\Charlie_1_4_Colored.paa
+\z\cav\addons\insignia\data\Charlie_1_4.paa
+\z\cav\addons\insignia\data\Charlie_1.paa
+\z\cav\addons\insignia\data\Charlie_2_1.paa
+\z\cav\addons\insignia\data\Charlie_2_2.paa
+\z\cav\addons\insignia\data\Charlie_2_3.paa
+\z\cav\addons\insignia\data\Charlie_2_4.paa
+\z\cav\addons\insignia\data\Charlie_2.paa
+\z\cav\addons\insignia\data\Custom_Cav_7_m81.paa
+\z\cav\addons\insignia\data\Custom_Cav_7_ocp.paa
+\z\cav\addons\insignia\data\Custom_Cav_7.paa
+\z\cav\addons\insignia\data\Specialized_Airborne.paa
+\z\cav\addons\insignia\data\Specialized_Apollo.paa
+\z\cav\addons\insignia\data\Specialized_CLS.paa
+\z\cav\addons\insignia\data\Specialized_FollowMe.paa
+\z\cav\addons\insignia\data\Specialized_Medic0.paa
+\z\cav\addons\insignia\data\Specialized_Medic1.paa
+\z\cav\addons\insignia\data\Specialized_Mustang.paa
+\z\cav\addons\insignia\data\Specialized_Pegasus.paa
+\z\cav\addons\insignia\data\Specialized_Ranger.paa
+\z\cav\addons\insignia\data\Specialized_S3.paa
 ```
